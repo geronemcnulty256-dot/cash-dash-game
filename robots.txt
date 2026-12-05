@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geronemcnulty256-dot.github.io/cash-dash-game/sitemap.xml

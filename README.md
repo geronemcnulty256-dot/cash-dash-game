@@ -1,1 +1,15 @@
-# Cash Dash\n\nA mobile-friendly reflex game. Tap coins, avoid bombs, and beat your high score.\n\n## Publish\nThis repository is configured for GitHub Pages from the `main` branch root. Once Pages is enabled, the site will appear at `https://geronemcnulty256-dot.github.io/cash-dash-game/`.\n\n## Monetization\nNo advertising code is active. Add ads only after the site has original, useful content, a working contact page, updated privacy disclosures, and approval from an ad provider. Approval and earnings are not guaranteed. Game scores are not money or prizes.
+# Cash Dash
+
+A free browser-based 30-second reflex game. Tap coins, avoid bombs, and beat your high score.
+
+## Live site
+https://geronemcnulty256-dot.github.io/cash-dash-game/
+
+## Deploy
+Hosted with GitHub Pages from the root of the main branch.
+
+## Monetization status
+No ads, analytics, accounts, payments, cash rewards, or prize redemption are enabled. Scores are game points only. Do not add an ad network script or ads.txt publisher ID until the publisher account is approved and the correct publisher details are available. Update the privacy policy and obtain any required consent before enabling advertising or analytics.
+
+## Support
+Use the GitHub Issues page: https://github.com/geronemcnulty256-dot/cash-dash-game/issues
